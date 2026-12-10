@@ -4,10 +4,10 @@
 
 <h1 align="left">Skills</h1>
 
-![Programming Languages](https://skillicons.dev/icons?i=python,java,js,ts,html,css&theme=dark&perline=10)
+![Programming Languages](https://go-skill-icons.vercel.app/api/icons?i=python,java,js,ts,html,css&theme=dark&perline=10)
 
-![Frameworks & Libraries](https://skillicons.dev/icons?i=react,next,tailwindcss,spring,fastapi&theme=dark&perline=10)
+![Frameworks & Libraries](https://go-skill-icons.vercel.app/api/icons?i=react,next,tailwindcss,spring,fastify,fastapi&theme=dark&perline=10)
 
-![Development Tools](https://skillicons.dev/icons?i=postgresql,redis,nodejs,npm,pnpm,git,postman&theme=dark&perline=10)
+![Development Tools](https://go-skill-icons.vercel.app/api/icons?i=postgresql,redis,nodejs,npm,pnpm,git,postman&theme=dark&perline=10)
 
-![Environments](https://skillicons.dev/icons?i=azure,docker,vercel&theme=dark&perline=10)
+![Environments](https://go-skill-icons.vercel.app/api/icons?i=azure,docker,vercel,railway&theme=dark&perline=10)
